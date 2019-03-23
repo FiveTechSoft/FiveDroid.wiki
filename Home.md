@@ -1,8 +1,12 @@
-add_library( # Sets the name of the library
-        harbour
-
-        # Sets the library as a shared or static library
-        SHARED
-
-        # Provides a relative path to your source file(s)
-        "/Users/$ENV{USER}/harbour/lib/darwin/clang/libharbour.3.2.0.dylib" )
+Create Folder "jniLibs" inside "src/main/"
+Put all your .so libraries inside "src/main/jniLibs" folder
+Folder structure looks like, 
+|--app: 
+|--|--src: 
+|--|--|--main 
+|--|--|--|--jniLibs 
+|--|--|--|--|--armeabi 
+|--|--|--|--|--|--.so Files 
+|--|--|--|--|--x86 
+|--|--|--|--|--|--.so Files 
+No extra code requires just sync your project and run your application. 
